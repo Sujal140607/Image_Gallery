@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Gallery</title>
+  <link rel="shortcut icon" href="./assets/Gallery_icon.svg" type="image/x-icon">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <main>
+    <header>
+      <div class="left">
+        <img src="./assets/facebook.svg" alt="facebook icon">
+        <img src="./assets/twitter.svg" alt="twitter icon">
+        <img src="./assets/discord.svg" alt="discord icon">
+        <img src="./assets/pinterest.svg" alt="pinterest icon">
+        <img src="./assets/instagram.svg" alt="instagram icon">
+      </div>
+      <div class="center">
+        <img src="./assets/text.svg" alt="text icon">
+      </div>
+      <div class="right">
+        <img src="./assets/share.svg" alt="share icon">
+        <img src="./assets/cart.svg" alt="cart icon">
+        <img src="./assets/menu.svg" alt="menu icon">
+      </div>
+    </header>
+
+    <nav>
+      <p>HOME <i class="ri-arrow-down-s-line"></i></p>
+      <p>GALLERY <i class="ri-arrow-down-s-line"></i></p>
+      <p>PORTFOLIO <i class="ri-arrow-down-s-line"></i></p>
+      <p>PAGES <i class="ri-arrow-down-s-line"></i></p>
+      <p>BLOG <i class="ri-arrow-down-s-line"></i></p>
+      <p>CLIENT <i class="ri-arrow-down-s-line"></i></p>
+      <p>SHORTCODES <i class="ri-arrow-down-s-line"></i></p>
+      <p>FEATURE <i class="ri-arrow-down-s-line"></i></p>
+    </nav>
+
+    <div class="text">
+      <h3>IMAGE GALLERY</h3>
+      <h4>CHECKOUT OUR LATEST GALLERY</h4>
+    </div>
+    <content>
+      <div class="gallery">
+        <div class="card">
+          <img src="https://i.pinimg.com/736x/ba/5b/83/ba5b83dea5e07a5a4d9e51f7b61029a5.jpg" alt="image 1">
+        </div>
+        <div class="card">
+          <img src="https://i.pinimg.com/1200x/96/57/1e/96571eeb86b1c71b2338864b259e5d60.jpg" alt="image 2">
+        </div>
+        <div class="card">
+          <img src="https://i.pinimg.com/736x/21/ca/6d/21ca6dbf87f607a65ee89fddba2cce41.jpg" alt="image 3">
+        </div>
+        <div class="card">
+          <img src="https://i.pinimg.com/1200x/b6/39/4e/b6394ed71372f301dcb1e995bf2d1949.jpg" alt="image 4">
+        </div>
+        <div class="card">
+          <img src="https://i.pinimg.com/1200x/6e/6f/ab/6e6fabb9dc098efb68ad1d01846d5f59.jpg" alt="image 5">
+        </div>
+        <div class="card">
+          <img src="https://i.pinimg.com/736x/81/94/12/819412bd80ce5926e47db10cbadc5a72.jpg" alt="image 6">
+        </div>
+        <div class="card">
+          <img src="https://i.pinimg.com/736x/a8/e5/c5/a8e5c5f756ad1179e194bc3205d8b144.jpg" alt="image 7">
+        </div>
+        <div class="card">
+          <img src="https://i.pinimg.com/736x/44/88/a9/4488a9e0fb73d63e5c6639a0c838d770.jpg" alt="image 8">
+        </div>
+        <div class="card">
+          <img src="https://i.pinimg.com/1200x/71/03/71/7103715b95e36a59027f9b4c74770fcd.jpg" alt="image 9">
+        </div>
+        <div class="card">
+          <img src="https://i.pinimg.com/736x/b4/6e/6d/b46e6d9469b39e34835e9b1b937196e6.jpg" alt="image 10">
+        </div>
+        <div class="card">
+          <img src="https://i.pinimg.com/736x/36/c9/8b/36c98b4864e64efca8809578419657c1.jpg" alt="image 11">
+        </div>
+        <div class="card">
+          <img src="https://i.pinimg.com/736x/dc/8f/7f/dc8f7fd08060a29038c5c128af23494d.jpg" alt="image 12">
+        </div>
+      </div>
+      
+      <div class="lightbox" id="lightbox">
+        <span class="close">&times;</span>
+
+        <button class="nav prev">&#10094;</button>
+        <img class="lightbox-img">
+        <button class="nav next">&#10095;</button>
+      </div>
+
+    </content>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
